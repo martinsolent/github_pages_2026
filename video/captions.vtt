@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:03.893
+You have built a prototype and saved it as an HTML file.
+
+2
+00:00:03.893 --> 00:00:09.153
+In this video we put it online with GitHub Pages, so you can share it and test it.
+
+3
+00:00:10.067 --> 00:00:11.701
+This is the finished result.
+
+4
+00:00:11.701 --> 00:00:15.613
+It is a dashboard for a café owner, running as an ordinary website.
+
+5
+00:00:16.500 --> 00:00:21.151
+On your GitHub profile, open the Repositories tab and select the green New button.
+
+6
+00:00:22.067 --> 00:00:26.615
+Give the repository a short name with no spaces. I'm using cafe_app.
+
+7
+00:00:26.615 --> 00:00:29.491
+GitHub confirms that the name is available.
+
+8
+00:00:30.400 --> 00:00:33.404
+Keep the repository public, and switch on Add README.
+
+9
+00:00:33.404 --> 00:00:36.011
+A README explains what your repository is for.
+
+10
+00:00:36.900 --> 00:00:38.799
+Then select Create repository.
+
+11
+00:00:39.700 --> 00:00:44.671
+The new repository holds one file, the README, with the repository name as its title.
+
+12
+00:00:45.567 --> 00:00:49.407
+Now add your prototype. Select Add file, then Upload files.
+
+13
+00:00:50.300 --> 00:00:55.263
+Drag your HTML file onto the page. Dragging and dropping is fine for a quick test.
+
+14
+00:00:55.263 --> 00:01:00.711
+For regular work, push your files from Visual Studio Code, GitHub Desktop or the terminal.
+
+15
+00:01:01.600 --> 00:01:04.471
+When the file has loaded, select Commit changes.
+
+16
+00:01:04.471 --> 00:01:08.896
+A commit is a saved, named change, so you can go back to earlier versions.
+
+17
+00:01:09.800 --> 00:01:13.392
+The file is in the repository, but it has a long name.
+
+18
+00:01:13.392 --> 00:01:16.584
+A web server looks for a file called index.html.
+
+19
+00:01:17.500 --> 00:01:21.745
+Select the file name to open it, then select the pencil icon to edit.
+
+20
+00:01:22.633 --> 00:01:27.604
+Change the file name to index.html, all in lowercase, with no spaces.
+
+21
+00:01:28.500 --> 00:01:31.444
+Select Commit changes, check the message, and commit.
+
+22
+00:01:32.333 --> 00:01:35.469
+The repository now contains index.html.
+
+23
+00:01:36.367 --> 00:01:39.588
+Next, open Settings, and choose Pages from the sidebar.
+
+24
+00:01:40.500 --> 00:01:44.297
+Under Branch, choose main, leave the folder as root, and select Save.
+
+25
+00:01:45.200 --> 00:01:48.677
+GitHub confirms that your site is being built from the main branch.
+
+26
+00:01:49.567 --> 00:01:51.782
+Open the Actions tab to watch the build.
+
+27
+00:01:51.782 --> 00:01:55.327
+Your site is not available until it has been built and deployed.
+
+28
+00:01:56.233 --> 00:01:59.924
+Wait for the green ticks. Warnings are not necessarily a problem.
+
+29
+00:01:59.924 --> 00:02:03.273
+If the build fails, copy the error and ask Copilot to help.
+
+30
+00:02:04.167 --> 00:02:07.249
+Back on the Code tab, select the cog next to About.
+
+31
+00:02:07.249 --> 00:02:09.969
+Tick Use your GitHub Pages website, and save.
+
+32
+00:02:10.867 --> 00:02:14.792
+The link to your site now appears under About. Open it in a new tab.
+
+33
+00:02:15.700 --> 00:02:16.938
+Your prototype is live.
+
+34
+00:02:16.938 --> 00:02:20.436
+Click through it to check that everything works as it did before.
+
+35
+00:02:21.333 --> 00:02:24.875
+You can send testers the link, or give them a QR code to scan.
+
+36
+00:02:25.767 --> 00:02:27.248
+Now write a proper README.
+
+37
+00:02:27.248 --> 00:02:35.111
+Go back to the chat where you built the prototype, and ask for a short description of its purpose, key features and files, as a README.md.
+
+38
+00:02:36.000 --> 00:02:38.411
+Switch to the code view, and copy the Markdown.
+
+39
+00:02:39.300 --> 00:02:43.737
+In GitHub, edit the README. Delete the old title and paste in the new text.
+
+40
+00:02:44.633 --> 00:02:48.082
+Preview it, and read it all. You are responsible for what it says.
+
+41
+00:02:48.082 --> 00:02:49.284
+Then commit the change.
+
+42
+00:02:50.200 --> 00:02:51.571
+Check the file names.
+
+43
+00:02:51.571 --> 00:02:58.947
+This README still used the old name, so change it to index.html, both under How to run it and in the Files table.
+
+44
+00:02:59.833 --> 00:03:03.332
+Commit that change. Copilot can suggest the message for you.
+
+45
+00:03:04.233 --> 00:03:07.476
+To add a description, copy the first paragraph of the README.
+
+46
+00:03:08.367 --> 00:03:12.100
+Select the cog next to About, paste it into the description, and save.
+
+47
+00:03:13.000 --> 00:03:16.915
+You now have an index file, a README, a description and a working link.
+
+48
+00:03:16.915 --> 00:03:21.491
+Give your repositories that information, so visitors know what they are looking at.
